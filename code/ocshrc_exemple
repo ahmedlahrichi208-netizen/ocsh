@@ -1,0 +1,4 @@
+# Exemple de fichier ~/.ocshrc : lu au demarrage d ocsh
+# Copier avec : cp ocshrc_exemple ~/.ocshrc
+say Bienvenue dans ocsh !
+export EQUIPE=ocsh

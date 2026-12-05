@@ -1,0 +1,38 @@
+# Script de démonstration ocsh (Jalon 6)
+say === for ===
+for x in un deux trois
+do
+    say element : $x
+done
+
+say === if / else ===
+if test -f f.txt
+then
+    say f.txt existe
+else
+    say f.txt n existe pas
+fi
+if test -f makaynch.txt
+then
+    say ERREUR
+else
+    say makaynch.txt n existe pas
+fi
+
+say === while ===
+newfile drapeau.txt
+while test -f drapeau.txt
+do
+    say tour de while
+    del drapeau.txt
+done
+
+say === imbrique ===
+for f in $(ls)
+do
+    if test -d $f
+    then
+        say $f est un dossier
+    fi
+done
+say fin du script
